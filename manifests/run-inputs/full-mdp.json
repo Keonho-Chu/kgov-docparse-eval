@@ -1,0 +1,1602 @@
+[
+ {
+  "id": "ko_academicpaper_39",
+  "stem": "ko_academicpaper_39",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_academicpaper_39/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_academicpaper_39_indoor_light_top_wrinkle",
+  "stem": "ko_academicpaper_39_indoor_light_top_wrinkle",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_academicpaper_39_indoor_light_top_wrinkle/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_academicpaper_39_indoor_light_top_wrinkle_bend-in",
+  "stem": "ko_academicpaper_39_indoor_light_top_wrinkle_bend-in",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_academicpaper_39_indoor_light_top_wrinkle_bend-in/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_academicpaper_39_outdoor_light_top_hold",
+  "stem": "ko_academicpaper_39_outdoor_light_top_hold",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_academicpaper_39_outdoor_light_top_hold/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_academicpaper_40",
+  "stem": "ko_academicpaper_40",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_academicpaper_40/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_academicpaper_40_indoor_light_top",
+  "stem": "ko_academicpaper_40_indoor_light_top",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_academicpaper_40_indoor_light_top/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_academicpaper_40_indoor_light_top_wrinkle_hold",
+  "stem": "ko_academicpaper_40_indoor_light_top_wrinkle_hold",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_academicpaper_40_indoor_light_top_wrinkle_hold/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_academicpaper_40_outdoor_light_top_hold",
+  "stem": "ko_academicpaper_40_outdoor_light_top_hold",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_academicpaper_40_outdoor_light_top_hold/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_academicpaper_41",
+  "stem": "ko_academicpaper_41",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_academicpaper_41/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_academicpaper_41_indoor_light_left_crease",
+  "stem": "ko_academicpaper_41_indoor_light_left_crease",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_academicpaper_41_indoor_light_left_crease/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_academicpaper_41_indoor_light_top_crease",
+  "stem": "ko_academicpaper_41_indoor_light_top_crease",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_academicpaper_41_indoor_light_top_crease/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_academicpaper_41_outdoor_light_top_hold_crease",
+  "stem": "ko_academicpaper_41_outdoor_light_top_hold_crease",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_academicpaper_41_outdoor_light_top_hold_crease/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_academicpaper_42",
+  "stem": "ko_academicpaper_42",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_academicpaper_42/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_academicpaper_42_indoor_light_down",
+  "stem": "ko_academicpaper_42_indoor_light_down",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_academicpaper_42_indoor_light_down/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_academicpaper_42_indoor_light_top_shadow",
+  "stem": "ko_academicpaper_42_indoor_light_top_shadow",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_academicpaper_42_indoor_light_top_shadow/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_academicpaper_42_outdoor_light_top",
+  "stem": "ko_academicpaper_42_outdoor_light_top",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_academicpaper_42_outdoor_light_top/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_book_1",
+  "stem": "ko_book_1",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_book_1/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_book_1_indoor_light_top_wrinkle",
+  "stem": "ko_book_1_indoor_light_top_wrinkle",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_book_1_indoor_light_top_wrinkle/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_book_1_indoor_underexposure_flashlight-on_oblique_wrinkle",
+  "stem": "ko_book_1_indoor_underexposure_flashlight-on_oblique_wrinkle",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_book_1_indoor_underexposure_flashlight-on_oblique_wrinkle/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_book_1_outdoor_light_top_hold",
+  "stem": "ko_book_1_outdoor_light_top_hold",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_book_1_outdoor_light_top_hold/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_book_2",
+  "stem": "ko_book_2",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_book_2/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_book_2_indoor_light_left",
+  "stem": "ko_book_2_indoor_light_left",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_book_2_indoor_light_left/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_book_2_indoor_light_left_crease_bend-in",
+  "stem": "ko_book_2_indoor_light_left_crease_bend-in",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_book_2_indoor_light_left_crease_bend-in/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_book_2_outdoor_underexposure_flashlight-on_top",
+  "stem": "ko_book_2_outdoor_underexposure_flashlight-on_top",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_book_2_outdoor_underexposure_flashlight-on_top/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_book_3",
+  "stem": "ko_book_3",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_book_3/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_book_3_indoor_light_left_wrinkle",
+  "stem": "ko_book_3_indoor_light_left_wrinkle",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_book_3_indoor_light_left_wrinkle/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_book_3_indoor_light_top_wrinkle_shadow",
+  "stem": "ko_book_3_indoor_light_top_wrinkle_shadow",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_book_3_indoor_light_top_wrinkle_shadow/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_book_3_outdoor_light_top_bend-in",
+  "stem": "ko_book_3_outdoor_light_top_bend-in",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_book_3_outdoor_light_top_bend-in/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_book_4",
+  "stem": "ko_book_4",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_book_4/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_book_4_indoor_underexposure_flashlight-off_top_crease_hold",
+  "stem": "ko_book_4_indoor_underexposure_flashlight-off_top_crease_hold",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_book_4_indoor_underexposure_flashlight-off_top_crease_hold/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_book_4_indoorlight_top_crease_bend-in",
+  "stem": "ko_book_4_indoorlight_top_crease_bend-in",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_book_4_indoorlight_top_crease_bend-in/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_book_4_outdoor_light_top_hold",
+  "stem": "ko_book_4_outdoor_light_top_hold",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_book_4_outdoor_light_top_hold/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_book_5",
+  "stem": "ko_book_5",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_book_5/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_book_5_indoor_light_top_hold",
+  "stem": "ko_book_5_indoor_light_top_hold",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_book_5_indoor_light_top_hold/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_book_5_indoor_light_top_shadow_hold",
+  "stem": "ko_book_5_indoor_light_top_shadow_hold",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_book_5_indoor_light_top_shadow_hold/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_book_5_outdoor_light_top_hold",
+  "stem": "ko_book_5_outdoor_light_top_hold",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_book_5_outdoor_light_top_hold/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_book_6",
+  "stem": "ko_book_6",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_book_6/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_book_6_indoor_light_top_bend-in",
+  "stem": "ko_book_6_indoor_light_top_bend-in",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_book_6_indoor_light_top_bend-in/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_book_6_indoor_underexposure_flashlight-on_oblique",
+  "stem": "ko_book_6_indoor_underexposure_flashlight-on_oblique",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_book_6_indoor_underexposure_flashlight-on_oblique/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_book_6_outdoor_light_top_hold",
+  "stem": "ko_book_6_outdoor_light_top_hold",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_book_6_outdoor_light_top_hold/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_exampaper_24",
+  "stem": "ko_exampaper_24",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_exampaper_24/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_exampaper_24_indoor_light_oblique_crease_hold",
+  "stem": "ko_exampaper_24_indoor_light_oblique_crease_hold",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_exampaper_24_indoor_light_oblique_crease_hold/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_exampaper_24_indoor_light_top_bend-in",
+  "stem": "ko_exampaper_24_indoor_light_top_bend-in",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_exampaper_24_indoor_light_top_bend-in/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_exampaper_24_outdoor_light_left_crease",
+  "stem": "ko_exampaper_24_outdoor_light_left_crease",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_exampaper_24_outdoor_light_left_crease/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_exampaper_25",
+  "stem": "ko_exampaper_25",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_exampaper_25/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_exampaper_25_indoor_light_top",
+  "stem": "ko_exampaper_25_indoor_light_top",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_exampaper_25_indoor_light_top/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_exampaper_25_indoor_light_top_hold",
+  "stem": "ko_exampaper_25_indoor_light_top_hold",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_exampaper_25_indoor_light_top_hold/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_exampaper_25_outdoor_underexposure_flashlight-on_left_blur",
+  "stem": "ko_exampaper_25_outdoor_underexposure_flashlight-on_left_blur",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_exampaper_25_outdoor_underexposure_flashlight-on_left_blur/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_exampaper_26",
+  "stem": "ko_exampaper_26",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_exampaper_26/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_exampaper_26_indoor_light_top",
+  "stem": "ko_exampaper_26_indoor_light_top",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_exampaper_26_indoor_light_top/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_exampaper_26_indoor_underexposure_flashlight-on_top_hold",
+  "stem": "ko_exampaper_26_indoor_underexposure_flashlight-on_top_hold",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_exampaper_26_indoor_underexposure_flashlight-on_top_hold/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_exampaper_26_outdoor_light_top",
+  "stem": "ko_exampaper_26_outdoor_light_top",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_exampaper_26_outdoor_light_top/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_exampaper_28",
+  "stem": "ko_exampaper_28",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_exampaper_28/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_exampaper_28_indoor_light_top_blur",
+  "stem": "ko_exampaper_28_indoor_light_top_blur",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_exampaper_28_indoor_light_top_blur/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_exampaper_28_indoor_underexposure_flashlight-on_right",
+  "stem": "ko_exampaper_28_indoor_underexposure_flashlight-on_right",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_exampaper_28_indoor_underexposure_flashlight-on_right/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_exampaper_28_outdoor_light_top_hold",
+  "stem": "ko_exampaper_28_outdoor_light_top_hold",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_exampaper_28_outdoor_light_top_hold/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_exampaper_29",
+  "stem": "ko_exampaper_29",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_exampaper_29/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_exampaper_29_indoor_light_oblique_hold",
+  "stem": "ko_exampaper_29_indoor_light_oblique_hold",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_exampaper_29_indoor_light_oblique_hold/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_exampaper_29_indoor_light_top_bend-out",
+  "stem": "ko_exampaper_29_indoor_light_top_bend-out",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_exampaper_29_indoor_light_top_bend-out/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_exampaper_29_outdoor_light_top_hold",
+  "stem": "ko_exampaper_29_outdoor_light_top_hold",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_exampaper_29_outdoor_light_top_hold/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_financialreport_12",
+  "stem": "ko_financialreport_12",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_financialreport_12/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_financialreport_12_indoor_light_top_wrinkle",
+  "stem": "ko_financialreport_12_indoor_light_top_wrinkle",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_financialreport_12_indoor_light_top_wrinkle/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_financialreport_12_indoor_light_top_wrinkle_hold",
+  "stem": "ko_financialreport_12_indoor_light_top_wrinkle_hold",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_financialreport_12_indoor_light_top_wrinkle_hold/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_financialreport_12_outdoor_light_top_hold",
+  "stem": "ko_financialreport_12_outdoor_light_top_hold",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_financialreport_12_outdoor_light_top_hold/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_financialreport_13",
+  "stem": "ko_financialreport_13",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_financialreport_13/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_financialreport_13_indoor_light_top_crease",
+  "stem": "ko_financialreport_13_indoor_light_top_crease",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_financialreport_13_indoor_light_top_crease/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_financialreport_13_indoor_light_top_crease_bend-in",
+  "stem": "ko_financialreport_13_indoor_light_top_crease_bend-in",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_financialreport_13_indoor_light_top_crease_bend-in/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_financialreport_13_outdoor_light_top_crease",
+  "stem": "ko_financialreport_13_outdoor_light_top_crease",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_financialreport_13_outdoor_light_top_crease/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_financialreport_14",
+  "stem": "ko_financialreport_14",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_financialreport_14/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_financialreport_14_indoor_light_shadow_top",
+  "stem": "ko_financialreport_14_indoor_light_shadow_top",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_financialreport_14_indoor_light_shadow_top/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_financialreport_14_indoor_light_top_shadow",
+  "stem": "ko_financialreport_14_indoor_light_top_shadow",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_financialreport_14_indoor_light_top_shadow/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_financialreport_14_outdoor_underexposure_flashlight-off_top",
+  "stem": "ko_financialreport_14_outdoor_underexposure_flashlight-off_top",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_financialreport_14_outdoor_underexposure_flashlight-off_top/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_financialreport_15",
+  "stem": "ko_financialreport_15",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_financialreport_15/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_financialreport_15_indoor_indoor_light_top",
+  "stem": "ko_financialreport_15_indoor_indoor_light_top",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_financialreport_15_indoor_indoor_light_top/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_financialreport_15_indoor_light_top_bend-in_hold",
+  "stem": "ko_financialreport_15_indoor_light_top_bend-in_hold",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_financialreport_15_indoor_light_top_bend-in_hold/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_financialreport_15_outdoor_light_oblique",
+  "stem": "ko_financialreport_15_outdoor_light_oblique",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_financialreport_15_outdoor_light_oblique/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_magazine_30",
+  "stem": "ko_magazine_30",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_magazine_30/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_magazine_30_indoor_light_top",
+  "stem": "ko_magazine_30_indoor_light_top",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_magazine_30_indoor_light_top/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_magazine_30_indoor_light_top_bend-in",
+  "stem": "ko_magazine_30_indoor_light_top_bend-in",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_magazine_30_indoor_light_top_bend-in/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_magazine_30_outdoor_light_top_oblique",
+  "stem": "ko_magazine_30_outdoor_light_top_oblique",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_magazine_30_outdoor_light_top_oblique/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_magazine_31",
+  "stem": "ko_magazine_31",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_magazine_31/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_magazine_31_indoor_light_top_hold",
+  "stem": "ko_magazine_31_indoor_light_top_hold",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_magazine_31_indoor_light_top_hold/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_magazine_31_indoor_light_top_shadow_hold",
+  "stem": "ko_magazine_31_indoor_light_top_shadow_hold",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_magazine_31_indoor_light_top_shadow_hold/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_magazine_31_outdoor_light_top_blur",
+  "stem": "ko_magazine_31_outdoor_light_top_blur",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_magazine_31_outdoor_light_top_blur/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_magazine_33",
+  "stem": "ko_magazine_33",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_magazine_33/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_magazine_33_indoor_light_right",
+  "stem": "ko_magazine_33_indoor_light_right",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_magazine_33_indoor_light_right/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_magazine_33_indoor_light_top_hold",
+  "stem": "ko_magazine_33_indoor_light_top_hold",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_magazine_33_indoor_light_top_hold/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_magazine_33_outdoor_light_oblique_hold",
+  "stem": "ko_magazine_33_outdoor_light_oblique_hold",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_magazine_33_outdoor_light_oblique_hold/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_magazine_34",
+  "stem": "ko_magazine_34",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_magazine_34/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_magazine_34_indoor_light_right",
+  "stem": "ko_magazine_34_indoor_light_right",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_magazine_34_indoor_light_right/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_magazine_34_indoor_light_top_hold",
+  "stem": "ko_magazine_34_indoor_light_top_hold",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_magazine_34_indoor_light_top_hold/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_magazine_34_outdoor_light_right",
+  "stem": "ko_magazine_34_outdoor_light_right",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_magazine_34_outdoor_light_right/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_magazine_35",
+  "stem": "ko_magazine_35",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_magazine_35/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_magazine_35_indoor_light_top_crease",
+  "stem": "ko_magazine_35_indoor_light_top_crease",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_magazine_35_indoor_light_top_crease/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_magazine_35_indoor_light_top_shadow",
+  "stem": "ko_magazine_35_indoor_light_top_shadow",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_magazine_35_indoor_light_top_shadow/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_magazine_35_outdoor_light_top",
+  "stem": "ko_magazine_35_outdoor_light_top",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_magazine_35_outdoor_light_top/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_newspaper_43",
+  "stem": "ko_newspaper_43",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_newspaper_43/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_newspaper_43_indoor_light_down_hold",
+  "stem": "ko_newspaper_43_indoor_light_down_hold",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_newspaper_43_indoor_light_down_hold/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_newspaper_43_indoor_light_top_hold",
+  "stem": "ko_newspaper_43_indoor_light_top_hold",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_newspaper_43_indoor_light_top_hold/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_newspaper_43_outdoor_light_top_crease",
+  "stem": "ko_newspaper_43_outdoor_light_top_crease",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_newspaper_43_outdoor_light_top_crease/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_newspaper_44",
+  "stem": "ko_newspaper_44",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_newspaper_44/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_newspaper_44_indoor_light_top",
+  "stem": "ko_newspaper_44_indoor_light_top",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_newspaper_44_indoor_light_top/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_newspaper_44_indoor_light_top_shadow",
+  "stem": "ko_newspaper_44_indoor_light_top_shadow",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_newspaper_44_indoor_light_top_shadow/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_newspaper_44_outdoor_light_oblique",
+  "stem": "ko_newspaper_44_outdoor_light_oblique",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_newspaper_44_outdoor_light_oblique/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_newspaper_45",
+  "stem": "ko_newspaper_45",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_newspaper_45/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_newspaper_45_indoor_light_top_bend-in",
+  "stem": "ko_newspaper_45_indoor_light_top_bend-in",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_newspaper_45_indoor_light_top_bend-in/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_newspaper_45_indoor_light_top_hold",
+  "stem": "ko_newspaper_45_indoor_light_top_hold",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_newspaper_45_indoor_light_top_hold/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_newspaper_45_outdoor_light_right_shadow",
+  "stem": "ko_newspaper_45_outdoor_light_right_shadow",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_newspaper_45_outdoor_light_right_shadow/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_newspaper_46",
+  "stem": "ko_newspaper_46",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_newspaper_46/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_newspaper_46_indoor_light_top_bend-in",
+  "stem": "ko_newspaper_46_indoor_light_top_bend-in",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_newspaper_46_indoor_light_top_bend-in/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_newspaper_46_indoor_light_top_hold",
+  "stem": "ko_newspaper_46_indoor_light_top_hold",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_newspaper_46_indoor_light_top_hold/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_newspaper_46_outdoor_light_top_shadow",
+  "stem": "ko_newspaper_46_outdoor_light_top_shadow",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_newspaper_46_outdoor_light_top_shadow/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_newspaper_48",
+  "stem": "ko_newspaper_48",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_newspaper_48/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_newspaper_48_indoor_light_oblique_blur",
+  "stem": "ko_newspaper_48_indoor_light_oblique_blur",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_newspaper_48_indoor_light_oblique_blur/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_newspaper_48_indoor_light_top_hold",
+  "stem": "ko_newspaper_48_indoor_light_top_hold",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_newspaper_48_indoor_light_top_hold/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_newspaper_48_outdoor_underexposure_flashlight-on_top_blur",
+  "stem": "ko_newspaper_48_outdoor_underexposure_flashlight-on_top_blur",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_newspaper_48_outdoor_underexposure_flashlight-on_top_blur/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_newspaper_49",
+  "stem": "ko_newspaper_49",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_newspaper_49/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_newspaper_49_indoor_light_top",
+  "stem": "ko_newspaper_49_indoor_light_top",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_newspaper_49_indoor_light_top/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_newspaper_49_indoor_light_top_bend-in",
+  "stem": "ko_newspaper_49_indoor_light_top_bend-in",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_newspaper_49_indoor_light_top_bend-in/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_newspaper_49_outdoor_underexposure_flashlight-off_top",
+  "stem": "ko_newspaper_49_outdoor_underexposure_flashlight-off_top",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_newspaper_49_outdoor_underexposure_flashlight-off_top/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_slide_10",
+  "stem": "ko_slide_10",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_slide_10/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_slide_10_indoor_light_top_crease_bend-in",
+  "stem": "ko_slide_10_indoor_light_top_crease_bend-in",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_slide_10_indoor_light_top_crease_bend-in/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_slide_10_indoor_light_top_crease_hold",
+  "stem": "ko_slide_10_indoor_light_top_crease_hold",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_slide_10_indoor_light_top_crease_hold/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_slide_10_outdoor_light_top_crease",
+  "stem": "ko_slide_10_outdoor_light_top_crease",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_slide_10_outdoor_light_top_crease/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_slide_7",
+  "stem": "ko_slide_7",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_slide_7/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_slide_7_indoor_light_right",
+  "stem": "ko_slide_7_indoor_light_right",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_slide_7_indoor_light_right/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_slide_7_indoor_light_right_wrinkle",
+  "stem": "ko_slide_7_indoor_light_right_wrinkle",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_slide_7_indoor_light_right_wrinkle/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_slide_7_outdoor_light_oblique_blur_wrinkle",
+  "stem": "ko_slide_7_outdoor_light_oblique_blur_wrinkle",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_slide_7_outdoor_light_oblique_blur_wrinkle/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_slide_8",
+  "stem": "ko_slide_8",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_slide_8/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_slide_8_indoor_light_right_bend-in",
+  "stem": "ko_slide_8_indoor_light_right_bend-in",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_slide_8_indoor_light_right_bend-in/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_slide_8_indoor_light_top",
+  "stem": "ko_slide_8_indoor_light_top",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_slide_8_indoor_light_top/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_slide_8_outdoor_underexposure_flashlight-off_top_hold",
+  "stem": "ko_slide_8_outdoor_underexposure_flashlight-off_top_hold",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_slide_8_outdoor_underexposure_flashlight-off_top_hold/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_slide_9",
+  "stem": "ko_slide_9",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_slide_9/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_slide_9_indoor_light_top",
+  "stem": "ko_slide_9_indoor_light_top",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_slide_9_indoor_light_top/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_slide_9_indoor_light_top_crease",
+  "stem": "ko_slide_9_indoor_light_top_crease",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_slide_9_indoor_light_top_crease/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_slide_9_outdoor_light_left_hold_bend-in",
+  "stem": "ko_slide_9_outdoor_light_left_hold_bend-in",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_slide_9_outdoor_light_left_hold_bend-in/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_textbook_17",
+  "stem": "ko_textbook_17",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_textbook_17/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_textbook_17_indoor_light_down_crease",
+  "stem": "ko_textbook_17_indoor_light_down_crease",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_textbook_17_indoor_light_down_crease/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_textbook_17_indoor_light_top_crease",
+  "stem": "ko_textbook_17_indoor_light_top_crease",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_textbook_17_indoor_light_top_crease/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_textbook_17_outdoor_light_top_hold_crease_blur",
+  "stem": "ko_textbook_17_outdoor_light_top_hold_crease_blur",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_textbook_17_outdoor_light_top_hold_crease_blur/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_textbook_18",
+  "stem": "ko_textbook_18",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_textbook_18/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_textbook_18_indoor_light_down_hold",
+  "stem": "ko_textbook_18_indoor_light_down_hold",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_textbook_18_indoor_light_down_hold/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_textbook_18_indoor_light_top_hold",
+  "stem": "ko_textbook_18_indoor_light_top_hold",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_textbook_18_indoor_light_top_hold/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_textbook_18_outdoor_light_top_shadow_hold",
+  "stem": "ko_textbook_18_outdoor_light_top_shadow_hold",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_textbook_18_outdoor_light_top_shadow_hold/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_textbook_19",
+  "stem": "ko_textbook_19",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_textbook_19/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_textbook_19_indoor_light_top_crease_bend-out",
+  "stem": "ko_textbook_19_indoor_light_top_crease_bend-out",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_textbook_19_indoor_light_top_crease_bend-out/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_textbook_19_indoor_light_top_crease_hold",
+  "stem": "ko_textbook_19_indoor_light_top_crease_hold",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_textbook_19_indoor_light_top_crease_hold/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_textbook_19_outdoor_light_shadow_top_crease_bend-in",
+  "stem": "ko_textbook_19_outdoor_light_shadow_top_crease_bend-in",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_textbook_19_outdoor_light_shadow_top_crease_bend-in/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_textbook_20",
+  "stem": "ko_textbook_20",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_textbook_20/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_textbook_20_indoor_light_oblique",
+  "stem": "ko_textbook_20_indoor_light_oblique",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_textbook_20_indoor_light_oblique/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_textbook_20_indoor_light_top_bend-in",
+  "stem": "ko_textbook_20_indoor_light_top_bend-in",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_textbook_20_indoor_light_top_bend-in/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_textbook_20_outdoor_underexposure_flashlight-on_top",
+  "stem": "ko_textbook_20_outdoor_underexposure_flashlight-on_top",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_textbook_20_outdoor_underexposure_flashlight-on_top/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_textbook_21",
+  "stem": "ko_textbook_21",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_textbook_21/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_textbook_21_indoor_light_top",
+  "stem": "ko_textbook_21_indoor_light_top",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_textbook_21_indoor_light_top/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_textbook_21_indoor_light_top_crease_bend-out",
+  "stem": "ko_textbook_21_indoor_light_top_crease_bend-out",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_textbook_21_indoor_light_top_crease_bend-out/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_textbook_21_outdoor_light_top_oblique",
+  "stem": "ko_textbook_21_outdoor_light_top_oblique",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_textbook_21_outdoor_light_top_oblique/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_textbook_22",
+  "stem": "ko_textbook_22",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_textbook_22/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_textbook_22_indoor_light_top_crease",
+  "stem": "ko_textbook_22_indoor_light_top_crease",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_textbook_22_indoor_light_top_crease/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_textbook_22_indoor_light_top_crease_hold",
+  "stem": "ko_textbook_22_indoor_light_top_crease_hold",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_textbook_22_indoor_light_top_crease_hold/pages",
+  "pdf": null
+ },
+ {
+  "id": "ko_textbook_22_outdoor_light_top_hold",
+  "stem": "ko_textbook_22_outdoor_light_top_hold",
+  "group": "mdp",
+  "pages": [
+   1
+  ],
+  "pages_dir": "/home/ligs/LAI_ALT/bench-data/alt-bench-scripts/runs/mdp-K1/work/ko_textbook_22_outdoor_light_top_hold/pages",
+  "pdf": null
+ }
+]

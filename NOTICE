@@ -1,0 +1,14 @@
+kgov-docparse-eval
+Copyright 2026 KeonHo Chu
+
+This product includes software developed by third parties:
+
+- teds.py implements Tree-Edit-Distance-based Similarity (TEDS) following
+  Zhong, ShafieiBavani and Jimeno Yepes, "Image-based table recognition: data,
+  model, and evaluation" (ECCV 2020) and the IBM PubTabNet reference
+  implementation (Apache License 2.0), as used by OmniDocBench and MDPBench.
+  Cell-text distance uses RapidFuzz instead of the original distance package.
+
+The MDPBench evaluator (calculate_scores.py and its configuration) and the
+KoOCR-Bench v2 scorer are not included; they are used from their own
+repositories under their own licences.
