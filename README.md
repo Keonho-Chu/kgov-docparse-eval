@@ -17,6 +17,7 @@ contain the documents, the page images, the ground-truth text or any parser outp
 | `score.py`, `predparse.py`, `teds.py`, `unfence.py`, `pipe_ceiling.py` | korea.kr scorer: unit NED, Doc NED, TEDS, TEDS-S, trigram recall and precision, Space F1, paired bootstrap over documents |
 | `mdp_bootstrap.py`, `mdp_resolution_control.py` | MDPBench Korean: bootstrap over the 40 source documents on top of the official evaluator's per-page scores |
 | `tool_control.py`, `ocr_audit.py`, `leak_audit.py`, `rollouts.py`, `claude_agent_imgops.py` | Tool-use controls and session-log audits |
+| `alt-dev/gt_order_check.py` | Order-sensitive character NED between the ground truth and the PDF text layer (Section 3.4) |
 | `alt-dev/*_bootstrap*.py`, `alt-dev/latency_alt25.py`, `alt-dev/fn_reps_runstats.py` | Three-run means, KoOCR-Bench v2 page and source-document bootstraps, throughput |
 | `tools/clean.py` | The output cleaner applied before MDPBench and KoOCR-Bench scoring (removes page markers, anchors, HTML comments and generated figure descriptions; keeps figure titles and printed text) |
 | `make_tables_tiis.py`, `make_figures_tiis.py` | Regenerate the paper's tables and figures from the scoring logs (`results/tiis/`, on request) |
