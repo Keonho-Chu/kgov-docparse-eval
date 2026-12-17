@@ -1,8 +1,7 @@
 # kgov-docparse-eval
 
 Evaluation kit for parsing Korean government documents, released with the KSII TIIS paper
-*What the Prompt and the Text-Layer Hint Contribute: Layer-Independent Parsing of Korean Government
-Documents with an On-Premises Vision-Language Model*.
+*Prompts, Hints, and Tools: Disentangling Vision-Language Parsing of Korean Government Documents*.
 
 It contains the code that builds ground truth from the source HWPX/HWP files, the document-level
 scorer, the bootstrap scripts and the run manifests. The scoring logs behind the paper's tables are
